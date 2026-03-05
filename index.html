@@ -6,8 +6,108 @@
     <title>Horizons</title>
     <link rel="stylesheet" href="css/all.min.css" />
     <link rel="stylesheet" href="css/style.css" />
+
+    <style>
+      .loading-track::after {
+        animation: slide-bar 1s ease-in-out infinite;
+      }
+      @keyframes slide-bar {
+        0% {
+          left: -50%;
+        }
+        100% {
+          left: 150%;
+        }
+      }
+    </style>
   </head>
-  <body>
+  <body class="min-h-screen text-[#3d2b1f] overflow-hidden">
+    <!-- loading screen -->
+    <div class="loading-screen invisible fixed w-full h-full top-0 left-0 z-50 bg-amber-950 flex items-center justify-center flex-col gap-5 duration-200">
+      <div class="loadin-wordmark text-5xl tracking-[10px] font-light animate-pulse duration-300 transition-all text-white">HORIZONS</div>
+      <div class="loading-track w-36 h-px relative overflow-hidden bg-white/5 after:content-[''] after:absolute after:-left-1/2 after:w-1/2 after:h-full after:bg-[#c9a84c]"></div>
+    </div>
+    <!-- <div id="toast"></div> -->
+    <!-- nav -->
+    <nav class="fixed top-0 left-0 right-0 z-40 py-6 duration-200 transition-all bg-transparent">
+      <div class="container flex items-center justify-between mx-auto gap-8 px-12">
+        <a href="#" class="text-3xl font-light tracking-[4px] text-white">HORIZONS</a>
+        <div class="hidden md:flex items-center text-sm tracking-[2px] gap-8">
+          <a class="capitalize text-white/95 duration-200 hover:text-[#c9a84c]" href="#destinations">Destinations</a>
+          <a class="capitalize text-white/95 duration-200 hover:text-[#c9a84c]" href="#experiences">Experiences</a>
+          <a class="capitalize text-white/95 duration-200 hover:text-[#c9a84c]" href="#quotes">Quotes</a>
+          <a class="capitalize text-white/95 duration-200 hover:text-[#c9a84c]" href="#inspiration">Inspiration</a>
+          <button class="bg-transparent capitalize py-2 px-6 border border-white/50 rounded-[50px] text-xs tracking-[2px] cursor-pointer duration-200 hover:bg-[#c9a84c] hover:border-[#c9a84c] hover:text-white">Start planning</button>
+        </div>
+        <!-- menu sidebar modal in mobile -->
+         <!-- menu burger icon -->
+        <button class="md:hidden text-white cursor-pointer">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu w-6 h-6">
+            <line x1="4" x2="20" y1="12" y2="12"></line>
+            <line x1="4" x2="20" y1="6" y2="6"></line>
+            <line x1="4" x2="20" y1="18" y2="18"></line>
+          </svg>
+        </button>
+        <!-- close menu modal icon -->
+      <button class="hidden md:hidden">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x w-6 h-6">
+          <path d="M18 6 6 18"></path>
+          <path d="m6 6 12 12"></path>
+        </svg>
+      </button>
+      </div>
+      <!-- menu modal -->
+       <div></div>
+    </nav>
+
+    <main>
+      <!-- hero -->
+      <section class="flex items-center justify-center overflow-hidden h-screen">
+        <!-- bg-cover bg-center bg-[url('https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=1920&q=85')] scale-[1.12] will-change-transform -->
+        <div class="w-full h-full bg-[linear-gradient(155deg,rgba(45,59,46,0.65)_0%,rgba(61,43,31,0.42)_50%,rgba(74,85,104,0.52)_100%)]">
+          <div class="mx-auto z-10 text-center max-w-3xl py-0 px-8">
+            <div class="flex items-center justify-center gap-4 text-sm tracking-[5px] capitalize my-6 text-[#c9a84c]">
+              <div class="w-9 h-px bg-[#c9a84c] opacity-[0.55]"></div>
+              discover your world
+              <div class="w-9 h-px bg-[#c9a84c] opacity-[0.55]"></div>
+            </div>
+            <h1 class="text-[clamp(3.2rem,8vw,5.8rem)] leading-[1.08] font-light text-white mb-6 capitalize">where dreams <span class="italic text-[#c9a84c]">become</span> journeys</h1>
+            <p class="text-lg font-light text-white/25 mb-10">
+              Explore breathtaking destinations, immersive experiences,
+              <br />
+              and world-class study abroad opportunities.
+            </p>
+          </div>
+          <!--current weather -->
+          <!-- search -->
+          <div class="max-w-2xl mx-auto relative">
+            <div class="flex overflow-hidden bg-amber-50/10 backdrop-blur-lg border border-white/35 rounded-[60px] duration-200 transition-all focus-within:bg-amber-50/20 focus-within:shadow-[0_8px_38px_rgba(0,0,0,0.22)]">
+              <input type="text" class="flex-1 bg-transparent border-0 outline-0 py-4 px-8 text-white text-sm placeholder:text-white/50" placeholder="Search destinations, countries, universities…" />
+              <button class="bg-[#c9a84c] py-3 px-8 m-1 text-white text-sm tracking-[2px] capitalize border-[#c9a84c] rounded-[60px] duration-200 transition-all hover:bg-[#8b7355]">Explore</button>
+            </div>
+            <div class="search-dropdown hidden absolute top-[calc(100% + 8px)] left-0 bg-white z-40 max-h-72 overflow-hidden overflow-y-auto rounded-[160px] shadow-[0_20px_60px_rgba(61,43,31,0.18)]"></div>
+          </div>
+          <!-- numbers -->
+          <div class="flex justify-center gap-16 my-8" data-aos="fade-up" data-aos-delay="450">
+            <!-- add counter -->
+            <div class="text-center text-white text-sm tracking-[2px] capitalize opacity-[0.68]"><span class="block text-4xl font-light text-[#e8d5a3]">+180</span>Countries</div>
+            <div class="text-center text-white text-sm tracking-[2px] capitalize opacity-[0.68]"><span class="block text-4xl font-light text-[#e8d5a3]">+5K</span>Destinations</div>
+            <div class="text-center text-white text-sm tracking-[2px] capitalize opacity-[0.68]"><span class="block text-4xl font-light text-[#e8d5a3]">+2M</span>Travelers</div>
+          </div>
+        </div>
+      </section>
+      
+      <!-- destinations section -->
+       <section>
+        <div class="container">
+          <div>
+            <span> curated collections</span>
+            <h2>popular sp</h2>
+
+          </div>
+        </div>
+       </section>
+    </main>
     <script src="js/script.js"></script>
   </body>
 </html>
