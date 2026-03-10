@@ -4,10 +4,16 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Horizons</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css" />
     <link rel="stylesheet" href="css/all.min.css" />
     <link rel="stylesheet" href="css/style.css" />
 
     <style>
+      html {
+        scroll-behavior: smooth;
+      }
       .loading-track::after {
         animation: slide-bar 1s ease-in-out infinite;
       }
@@ -21,18 +27,17 @@
       }
     </style>
   </head>
-  <body class="min-h-screen text-[#3d2b1f] overflow-hidden">
+  <body class="min-h-screen bg-amber-50 font-['DM_Sans',sans_serif] text-[#3d2b1f]">
     <!-- loading screen -->
-    <div class="loading-screen invisible fixed w-full h-full top-0 left-0 z-50 bg-amber-950 flex items-center justify-center flex-col gap-5 duration-200">
-      <div class="loadin-wordmark text-5xl tracking-[10px] font-light animate-pulse duration-300 transition-all text-white">HORIZONS</div>
+    <!-- <div class="loading-screen fixed w-full h-full top-0 left-0 z-50 bg-amber-950 flex items-center justify-center flex-col gap-5 duration-200">
+      <div class="font-['Cormorant_Garamond',serif] text-5xl tracking-[10px] font-light animate-pulse duration-300 transition-all text-white">HORIZONS</div>
       <div class="loading-track w-36 h-px relative overflow-hidden bg-white/5 after:content-[''] after:absolute after:-left-1/2 after:w-1/2 after:h-full after:bg-[#c9a84c]"></div>
-    </div>
-    <!-- <div id="toast"></div> -->
+    </div> -->
     <!-- nav -->
     <nav class="fixed top-0 left-0 right-0 z-40 py-6 duration-200 transition-all bg-transparent">
       <div class="container flex items-center justify-between mx-auto gap-8 px-12">
-        <a href="#" class="text-3xl font-light tracking-[4px] text-white">HORIZONS</a>
-        <div class="hidden md:flex items-center text-sm tracking-[2px] gap-8">
+        <a href="#" class="text-3xl font-light tracking-[4px] text-white font-['Cormorant_Garamond',serif]">HORIZONS</a>
+        <div class=" md:flex items-center text-sm tracking-[2px] gap-8">
           <a class="capitalize text-white/95 duration-200 hover:text-[#c9a84c]" href="#destinations">Destinations</a>
           <a class="capitalize text-white/95 duration-200 hover:text-[#c9a84c]" href="#experiences">Experiences</a>
           <a class="capitalize text-white/95 duration-200 hover:text-[#c9a84c]" href="#quotes">Quotes</a>
@@ -41,73 +46,268 @@
         </div>
         <!-- menu sidebar modal in mobile -->
          <!-- menu burger icon -->
-        <button class="md:hidden text-white cursor-pointer">
+        <!-- <button class="md:hidden text-white cursor-pointer">
           <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu w-6 h-6">
             <line x1="4" x2="20" y1="12" y2="12"></line>
             <line x1="4" x2="20" y1="6" y2="6"></line>
             <line x1="4" x2="20" y1="18" y2="18"></line>
           </svg>
-        </button>
+        </button> -->
         <!-- close menu modal icon -->
-      <button class="hidden md:hidden">
+      <!-- <button class="hidden md:hidden">
         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x w-6 h-6">
           <path d="M18 6 6 18"></path>
           <path d="m6 6 12 12"></path>
         </svg>
       </button>
-      </div>
+      </div> -->
       <!-- menu modal -->
-       <div></div>
+       <!-- <div></div> -->
     </nav>
 
     <main>
       <!-- hero -->
-      <section class="flex items-center justify-center overflow-hidden h-screen">
+      <section class="flex items-center justify-center h-screen">
         <!-- bg-cover bg-center bg-[url('https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=1920&q=85')] scale-[1.12] will-change-transform -->
-        <div class="w-full h-full bg-[linear-gradient(155deg,rgba(45,59,46,0.65)_0%,rgba(61,43,31,0.42)_50%,rgba(74,85,104,0.52)_100%)]">
+        <div class="w-full h-full pt-14 bg-[linear-gradient(155deg,rgba(45,59,46,0.65)_0%,rgba(61,43,31,0.42)_50%,rgba(74,85,104,0.52)_100%)]">
           <div class="mx-auto z-10 text-center max-w-3xl py-0 px-8">
-            <div class="flex items-center justify-center gap-4 text-sm tracking-[5px] capitalize my-6 text-[#c9a84c]">
-              <div class="w-9 h-px bg-[#c9a84c] opacity-[0.55]"></div>
+            <div class="flex items-center justify-center gap-4 text-sm tracking-[5px] capitalize my-4 text-[#E8D5A3]">
+              <div class="w-9 h-px bg-[#E8D5A3] opacity-[0.55]"></div>
               discover your world
-              <div class="w-9 h-px bg-[#c9a84c] opacity-[0.55]"></div>
+              <div class="w-9 h-px bg-[#E8D5A3] opacity-[0.55]"></div>
             </div>
-            <h1 class="text-[clamp(3.2rem,8vw,5.8rem)] leading-[1.08] font-light text-white mb-6 capitalize">where dreams <span class="italic text-[#c9a84c]">become</span> journeys</h1>
-            <p class="text-lg font-light text-white/25 mb-10">
+            <h1 class="font-['Cormorant_Garamond',serif] text-[clamp(3.2rem,8vw,5.8rem)] leading-[1.08] font-light text-white mb-5 capitalize">where dreams <span class="italic text-[#E8D5A3]">become</span> journeys</h1>
+            <p class="text-lg/relaxed font-light text-white/25 mb-7">
               Explore breathtaking destinations, immersive experiences,
               <br />
               and world-class study abroad opportunities.
             </p>
           </div>
           <!--current weather -->
+          <div class="flex items-center justify-center mx-auto mb-4 gap-4 backdrop-blur-md border border-amber-50/20 py-3 px-6 max-w-80 text-white rounded-2xl bg-amber-50/15">
+            <div class="text-3xl text-center">
+              <!-- icon -->
+            </div>
+            <div>
+              <div class="flex align-baseline justify-center gap-2">
+                <span class="font-['Cormorant_Garamond',serif] text-2xl font-light">--C</span>
+                <span class="text-sm opacity-[0.78] capitalize"></span>
+              </div>
+              <div class="text-sm tracking-[2px] uppercase opacity-[0.6] mt-0.5">Detecting location</div>
+            </div>
+          </div>
           <!-- search -->
           <div class="max-w-2xl mx-auto relative">
-            <div class="flex overflow-hidden bg-amber-50/10 backdrop-blur-lg border border-white/35 rounded-[60px] duration-200 transition-all focus-within:bg-amber-50/20 focus-within:shadow-[0_8px_38px_rgba(0,0,0,0.22)]">
+            <div class="flex overflow-hidden bg-amber-50/10 backdrop-blur-lg border border-white/35 rounded-[60px] duration-200 transition-all focus-within:bg-amber-50/20 focus-within:shadow-[0_4px_16px_rgba(255,255,255,0.22)]">
               <input type="text" class="flex-1 bg-transparent border-0 outline-0 py-4 px-8 text-white text-sm placeholder:text-white/50" placeholder="Search destinations, countries, universities…" />
               <button class="bg-[#c9a84c] py-3 px-8 m-1 text-white text-sm tracking-[2px] capitalize border-[#c9a84c] rounded-[60px] duration-200 transition-all hover:bg-[#8b7355]">Explore</button>
             </div>
             <div class="search-dropdown hidden absolute top-[calc(100% + 8px)] left-0 bg-white z-40 max-h-72 overflow-hidden overflow-y-auto rounded-[160px] shadow-[0_20px_60px_rgba(61,43,31,0.18)]"></div>
           </div>
+          <!-- نقلها لسيكشن خاص -->
           <!-- numbers -->
-          <div class="flex justify-center gap-16 my-8" data-aos="fade-up" data-aos-delay="450">
+          <!-- <div class="flex justify-center gap-16 my-8"> -->
             <!-- add counter -->
-            <div class="text-center text-white text-sm tracking-[2px] capitalize opacity-[0.68]"><span class="block text-4xl font-light text-[#e8d5a3]">+180</span>Countries</div>
-            <div class="text-center text-white text-sm tracking-[2px] capitalize opacity-[0.68]"><span class="block text-4xl font-light text-[#e8d5a3]">+5K</span>Destinations</div>
-            <div class="text-center text-white text-sm tracking-[2px] capitalize opacity-[0.68]"><span class="block text-4xl font-light text-[#e8d5a3]">+2M</span>Travelers</div>
-          </div>
+            <!-- <div class="text-center text-white text-sm tracking-[2px] capitalize opacity-[0.68]"><span class="block text-4xl font-['Cormorant_Garamond',serif] font-light text-[#e8d5a3]">+180</span>Countries</div>
+            <div class="text-center text-white text-sm tracking-[2px] capitalize opacity-[0.68]"><span class="block text-4xl font-['Cormorant_Garamond',serif] font-light text-[#e8d5a3]">+5K</span>Destinations</div>
+            <div class="text-center text-white text-sm tracking-[2px] capitalize opacity-[0.68]"><span class="block text-4xl font-['Cormorant_Garamond',serif] font-light text-[#e8d5a3]">+2M</span>Travelers</div>
+          </div> -->
         </div>
       </section>
       
       <!-- destinations section -->
-       <section>
+       <section class="py-24">
         <div class="container">
-          <div>
-            <span> curated collections</span>
-            <h2>popular sp</h2>
+          <div class="text-center mb-14">
+            <span class="block text-sm tracking-[4px] capitalize text-[#c4a882] mb-4"> curated collections</span>
+            <h2 class="font-['Cormorant_Garamond',serif] font-normal text-[#3d2b1f] text-5xl/[1.2] capitalize ">popular <span class="italic text-[#c4a882]">destinations</span></h2>
+            <p class="text-sm/relaxed mx-auto text-[#8b7355] mt-3">Handpicked places that capture the imagination and stir the soul</p>
+          </div>
+          <!-- categories tabs -->
+          <div class="categories flex items-center justify-center flex-wrap gap-6 mb-10">
+            <button class="py-2 px-5 border-[#e8dcc8] bg-white rounded-[50px] text-sm tracking-[1.5px] capitalize text-[#8b7355] transition-all duration-200 hover:bg-[#3d2b1f] hover:border-[#3d2b1f] hover:text-white active:bg-[#3d2b1f] active:border-[#3d2b1f] active:text-white">All</button>
+            <button class="py-2 px-5 border-[#e8dcc8] bg-white rounded-[50px] text-sm tracking-[1.5px] capitalize text-[#8b7355] transition-all duration-200 hover:bg-[#3d2b1f] hover:border-[#3d2b1f] hover:text-white active:bg-[#3d2b1f] active:border-[#3d2b1f] active:text-white">beaches</button>
+            <button class="py-2 px-5 border-[#e8dcc8] bg-white rounded-[50px] text-sm tracking-[1.5px] capitalize text-[#8b7355] transition-all duration-200 hover:bg-[#3d2b1f] hover:border-[#3d2b1f] hover:text-white active:bg-[#3d2b1f] active:border-[#3d2b1f] active:text-white">mountains</button>
+            <button class="py-2 px-5 border-[#e8dcc8] bg-white rounded-[50px] text-sm tracking-[1.5px] capitalize text-[#8b7355] transition-all duration-200 hover:bg-[#3d2b1f] hover:border-[#3d2b1f] hover:text-white active:bg-[#3d2b1f] active:border-[#3d2b1f] active:text-white">culture</button>
+            <button class="py-2 px-5 border-[#e8dcc8] bg-white rounded-[50px] text-sm tracking-[1.5px] capitalize text-[#8b7355] transition-all duration-200 hover:bg-[#3d2b1f] hover:border-[#3d2b1f] hover:text-white active:bg-[#3d2b1f] active:border-[#3d2b1f] active:text-white">cities</button>
+            <button class="py-2 px-5 border-[#e8dcc8] bg-white rounded-[50px] text-sm tracking-[1.5px] capitalize text-[#8b7355] transition-all duration-200 hover:bg-[#3d2b1f] hover:border-[#3d2b1f] hover:text-white active:bg-[#3d2b1f] active:border-[#3d2b1f] active:text-white">nature</button>
+          </div>
+          <!-- cards -->
+          <div class="cards-wrapper grid md:grid-cols-2 lg:grid-cols-3 gap-8 mx-4">
+            <!-- card -->
+            <div class="opacity-100 translate-y-0 transition-all duration-200 overflow-hidden bg-white shadow-[0_4px_20px_rgba(61,43,31,.07)] cursor-pointer rounded-3xl hover:shadow-[0_20px_60px_rgba(61,43,31,.12)] group">
+              <div class="card-img-wrap relative h-56 overflow-hidden">
+                <img class="w-full h-full object-cover transition-all duration-500 group-hover:scale-[1.08]" src="https://images.unsplash.com/photo-1767840272324-2714d3cc087c?ixid=M3w4ODU0OTl8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzMxNDcyMjF8&ixlib=rb-4.1.0&w=600&h=400&q=80&fit=crop&auto=format" alt="" loading="lazy">
+                <div class="absolute top-4 left-4 bg-[#faf8f4]/80 backdrop-blur-sm text-sm tracking-[1.5px] text-[#8b7355] px-3 py-1.5 rounded-[50px] capitalize">Europe</div>
+                <button class="absolute top-4 right-4 w-9 h-9 rounded-full border-0 flex items-center justify-center text-lg transition-all bg-[#faf8f4]/90 hover:bg-[#c9a89a]">♡</button>
+              </div>
+              <!-- card body -->
+              <div class="p-6">
+                <div class="text-sm tracking-[2px] capitalize mt-1.5 text-[#c4a882]">country</div>
+                <div class="font-['Cormorant_Garamond',serif] text-2xl text-[#3d2b1f] mb-3.5 capitalize">name</div>
+                <div class="tags flex flex-wrap gap-2">
+                  <span class="textsm
+                  py-1 px-2.5 rounded-[50px] tracking-[1px] capitalize">tag 1</span>
+                  <span class="textsm
+                  py-1 px-2.5 rounded-[50px] tracking-[1px] capitalize">tag 1</span>
+                  <span class="textsm
+                  py-1 px-2.5 rounded-[50px] tracking-[1px] capitalize">tag 1</span>
+                  <span class="textsm
+                  py-1 px-2.5 rounded-[50px] tracking-[1px] capitalize">tag 1</span>
+                  <span class="textsm
+                  py-1 px-2.5 rounded-[50px] tracking-[1px] capitalize">tag 1</span>
+                </div>
+                <div class="flex items-center gap-1.5  mt-2.5 text-sm text-[#8b7355]">Checking weather...</div>
+              </div>
+            </div>
 
+             <!-- card -->
+            <div class="opacity-100 translate-y-0 transition-all duration-200 overflow-hidden bg-white shadow-[0_4px_20px_rgba(61,43,31,.07)] cursor-pointer rounded-3xl hover:shadow-[0_20px_60px_rgba(61,43,31,.12)] group">
+              <div class="card-img-wrap relative h-56 overflow-hidden">
+                <img class="w-full h-full object-cover transition-all duration-500 group-hover:scale-[1.08]" src="https://images.unsplash.com/photo-1767840272324-2714d3cc087c?ixid=M3w4ODU0OTl8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzMxNDcyMjF8&ixlib=rb-4.1.0&w=600&h=400&q=80&fit=crop&auto=format" alt="" loading="lazy">
+                <div class="absolute top-4 left-4 bg-[#faf8f4]/80 backdrop-blur-sm text-sm tracking-[1.5px] text-[#8b7355] px-3 py-1.5 rounded-[50px] capitalize">Europe</div>
+                <button class="absolute top-4 right-4 w-9 h-9 rounded-full border-0 flex items-center justify-center text-lg transition-all bg-[#faf8f4]/90 hover:bg-[#c9a89a]">♡</button>
+              </div>
+              <!-- card body -->
+              <div class="p-6">
+                <div class="text-sm tracking-[2px] capitalize mt-1.5 text-[#c4a882]">country</div>
+                <div class="font-['Cormorant_Garamond',serif] text-2xl text-[#3d2b1f] mb-3.5 capitalize">name</div>
+                <div class="tags flex flex-wrap gap-2">
+                  <span class="textsm
+                  py-1 px-2.5 rounded-[50px] tracking-[1px] capitalize">tag 1</span>
+                  <span class="textsm
+                  py-1 px-2.5 rounded-[50px] tracking-[1px] capitalize">tag 1</span>
+                  <span class="textsm
+                  py-1 px-2.5 rounded-[50px] tracking-[1px] capitalize">tag 1</span>
+                  <span class="textsm
+                  py-1 px-2.5 rounded-[50px] tracking-[1px] capitalize">tag 1</span>
+                  <span class="textsm
+                  py-1 px-2.5 rounded-[50px] tracking-[1px] capitalize">tag 1</span>
+                </div>
+                <div class="flex items-center gap-1.5  mt-2.5 text-sm text-[#8b7355]">Checking weather...</div>
+              </div>
+            </div>
+
+             <!-- card -->
+            <div class="opacity-100 translate-y-0 transition-all duration-200 overflow-hidden bg-white shadow-[0_4px_20px_rgba(61,43,31,.07)] cursor-pointer rounded-3xl hover:shadow-[0_20px_60px_rgba(61,43,31,.12)] group">
+              <div class="card-img-wrap relative h-56 overflow-hidden">
+                <img class="w-full h-full object-cover transition-all duration-500 group-hover:scale-[1.08]" src="https://images.unsplash.com/photo-1767840272324-2714d3cc087c?ixid=M3w4ODU0OTl8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzMxNDcyMjF8&ixlib=rb-4.1.0&w=600&h=400&q=80&fit=crop&auto=format" alt="" loading="lazy">
+                <div class="absolute top-4 left-4 bg-[#faf8f4]/80 backdrop-blur-sm text-sm tracking-[1.5px] text-[#8b7355] px-3 py-1.5 rounded-[50px] capitalize">Europe</div>
+                <button class="absolute top-4 right-4 w-9 h-9 rounded-full border-0 flex items-center justify-center text-lg transition-all bg-[#faf8f4]/90 hover:bg-[#c9a89a]">♡</button>
+              </div>
+              <!-- card body -->
+              <div class="p-6">
+                <div class="text-sm tracking-[2px] capitalize mt-1.5 text-[#c4a882]">country</div>
+                <div class="font-['Cormorant_Garamond',serif] text-2xl text-[#3d2b1f] mb-3.5 capitalize">name</div>
+                <div class="tags flex flex-wrap gap-2">
+                  <span class="textsm
+                  py-1 px-2.5 rounded-[50px] tracking-[1px] capitalize">tag 1</span>
+                  <span class="textsm
+                  py-1 px-2.5 rounded-[50px] tracking-[1px] capitalize">tag 1</span>
+                  <span class="textsm
+                  py-1 px-2.5 rounded-[50px] tracking-[1px] capitalize">tag 1</span>
+                  <span class="textsm
+                  py-1 px-2.5 rounded-[50px] tracking-[1px] capitalize">tag 1</span>
+                  <span class="textsm
+                  py-1 px-2.5 rounded-[50px] tracking-[1px] capitalize">tag 1</span>
+                </div>
+                <div class="flex items-center gap-1.5  mt-2.5 text-sm text-[#8b7355]">Checking weather...</div>
+              </div>
+            </div>
+          </div>
+          <div class="text-center text-[#c4a882] p-8 text-sm tracking-[2px] capitalize hidden">✦ Loading more destinations ✦</div>
+          <div class="dest-sentinel h-px"></div>
+        </div>
+       </section>
+      <!-- parallax-section -->
+       <section class="">
+        <div></div>
+        <div>
+          <div>
+            <span>every journey tells a story</span>
+            <h2>the worlds await your <span>curiosity</span></h2>
+            <p>From sun-drenched coastlines to ancient mountain temples — every destination holds a universe of discovery.</p>
           </div>
         </div>
        </section>
+      <!-- experiences section -->
+       <section>
+        <div class="container">
+          <div>
+            <span>Explore by Mood</span>
+            <h2>define your <span>experience</span></h2>
+            <p>Filter destinations by the kind of journey you crave</p>
+          </div>
+          <div></div>
+        </div>
+       </section>
+      <!-- Quotes section -->
+       <section>
+        <div>
+          <span>✦ Loading inspirations ✦</span>
+        </div>
+        <div></div>
+        <div></div>
+        <button></button>
+        <button></button>
+       </section>
+      <!-- inspirations section -->
+       <section>
+        <div>
+          <div>
+            <span>travel stories</span>
+            <h2>inspirational <span>journeys</span></h2>
+            <p>Stories that ignite the wanderer within</p>
+          </div>
+          <!-- carousel background -->
+          <div></div>
+        </div>
+       </section>
     </main>
+    <footer>
+      <div>
+        <div>
+          <div>
+            <div class="logo">HORIZONS</div>
+            <div class="foot-tag">Travel & Study Explorer</div>
+            <p class="foot-desc">Bridging the world of travel and education, one destination at a time.</p>
+          </div>
+          <div>
+            <div class="foot-head">Discover</div>
+            <a href="#destinations" class="foot-link">Destinations</a>
+            <a href="#experiences" class="foot-link">Experiences</a>
+            <a href="#inspiration" class="foot-link">Travel Stories</a>
+            <a href="#quotes-sec" class="foot-link">Travel Quotes</a>
+          </div>
+          <div>
+            <div class="foot-head">Study</div>
+            <a href="#study" class="foot-link">Study Abroad</a>
+            <a href="#uni-sec" class="foot-link">Universities</a>
+            <a href="#" class="foot-link">Scholarships</a>
+            <a href="#" class="foot-link">Language Programs</a>
+          </div>
+          <div>
+            <div class="foot-head">Company</div>
+            <a href="#" class="foot-link">About Us</a>
+            <a href="#" class="foot-link">Contact</a>
+            <a href="#" class="foot-link">Privacy Policy</a>
+            <a href="#" class="foot-link">Terms</a>
+          </div>
+        </div>
+        <hr class="foot-hr" />
+        <div class="foot-btm">
+          <div class="foot-copy">© 2025 Horizons. All rights reserved.</div>
+          <div style="display: flex; gap: 1.5rem">
+            <a href="#" class="foot-link">Instagram</a>
+            <a href="#" class="foot-link">Pinterest</a>
+            <a href="#" class="foot-link">YouTube</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
     <script src="js/script.js"></script>
   </body>
 </html>
