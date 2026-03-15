@@ -1,35 +1,49 @@
-// const ageInDays = (obj) => {
-//     const age = obj.age;
-//     return age !== undefined ? (typeof age === 'number' && age > 0 ? age * 365 : "Your age should be a positive number!") : "Invalid input!";
-// }
-   
-// console.log(ageInDays({name: "Dana", age: 28}))
-// console.log(ageInDays({name: "Tameem", age: 2}))
-// console.log(ageInDays({name: "Alex", age: -5}))
-// console.log(ageInDays({name: "Sam"}))
-
-
-const calc = (x , y, operation) => {
-    return (typeof x !== 'number' || (operation !== 'sqrt' && typeof y !== 'number')) ? "Invalid input! Please enter numbers for x and y (except for sqrt, which only needs x)" : (
-        (operation.toLowerCase() == "sum" || operation === "+") ? x + y :
-        (operation.toLowerCase() === "subtract" || operation === "-") ? x - y : 
-        (operation.toLowerCase() === "multiply" || operation === "*") ? x * y :
-        (operation.toLowerCase() === "modulus" || operation === "%")? (y !== 0 ? x % y : "Division by zero is not allowed!") :
-        (operation.toLowerCase() === "power" || operation === "^") ? Math.pow(x, y) :
-        (operation.toLowerCase() === "divide" || operation === "/") ? (y !== 0 ? x / y : "Division by zero is not allowed!") :
-        (operation.toLowerCase() === "sqrt") ? (x >= 0 ? Math.sqrt(x) : "x must be a positive number!") : "Invalid operation! Supported: sum/+, subtract/-, multiply/*, modulus/%, power/^, divide//, sqrt."
+// navbar styling on scroll
+const navbar = document.querySelector("nav");
+window.onscroll = () => {
+  const logo = navbar.querySelectorAll("a.logo , button");
+  const links = navbar.querySelectorAll("a:not(.logo)");
+  if (window.scrollY > 50) {
+    navbar.classList.remove("bg-transparent");
+    navbar.classList.add("bg-[#faf8f4]/90", "backdrop-blur-sm", "shadow-lg");
+    // nav elements style
+    logo.forEach((el) => {
+      el.classList.replace("text-white", "text-[#3d2b1f]");
+      //  nav button style
+      el.classList.contains("border-white/50")
+        ? el.classList.replace("border-white/50", "border-[#8b7355]")
+        : null;
+    });
+    links.forEach((link) =>
+      link.classList.replace("text-white/95", "text-[#8b7355]"),
     );
+  } else {
+    navbar.classList.remove("bg-[#faf8f4]/90", "backdrop-blur-sm", "shadow-lg");
+    navbar.classList.add("bg-transparent");
+    // nav elements style
+    logo.forEach((el) => {
+      el.classList.replace("text-[#3d2b1f]", "text-white");
+      // nav button style
+      el.classList.contains("border-[#8b7355]")
+        ? el.classList.replace("border-[#8b7355]", "border-white/50")
+        : null;
+    });
+    links.forEach((link) =>
+      link.classList.replace("text-[#8b7355]", "text-white/95"),
+    );
+  }
+};
+
+// menu in mobile
+const menuBtn =document.querySelector('.menu-icon')
+const mobileMenu = document.querySelector('.mobile-menu')
+
+menuBtn.onclick = () => {
+  mobileMenu.classList.toggle('hidden')
+  mobileMenu.classList.toggle('flex')
 }
-
-console.log(calc(4, 5, "sum"))
-
-console.log(calc(4, 5, "-"))
-console.log(calc(4, 5, "MULTIPLY"))
-console.log(calc(4, 0, "%"))
-console.log(calc(4, 3, "power"))
-console.log(calc(4, 0, "/"))
-console.log(calc(16, null, "sqrt"))
-console.log(calc(-16, null, "sqrt"))
-console.log(calc(4, 5, "Sum"))
-console.log(calc(3, 3, 'any thing'))
-console.log(calc(4, "6", "sum"))
+mobileMenu.querySelectorAll('a , button').forEach(el => {
+    el.onclick = () => {
+        mobileMenu.classList.replace('flex' , 'hidden')
+    }
+})
