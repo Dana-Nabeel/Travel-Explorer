@@ -4,8 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "dev": "tailwindcss -i ./css/input.css -o ./css/style.css --watch",
-    "build": "tailwindcss -i ./css/input.css -o ./css/style.css --minify"
+    "dev": "tailwindcss -i ./css/input.css -o ./css/style.css --watch --content",
+    "build": "tailwindcss -i ./css/input.css -o ./css/style.css --minify --content"
   },
   "keywords": [],
   "author": "",
