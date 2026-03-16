@@ -90,15 +90,20 @@
           </div>
           <!--current weather -->
           <div class="flex items-center justify-center mx-auto mb-4 gap-4 backdrop-blur-md border border-amber-50/20 py-3 px-6 max-w-70 text-white rounded-2xl bg-amber-50/15">
-            <div class="text-3xl text-center">
-              <!-- icon -->
-            </div>
-            <div>
-              <div class="flex align-baseline justify-center gap-2">
-                <span class="font-['Cormorant_Garamond',serif] text-2xl font-light">--C</span>
-                <span class="text-sm opacity-[0.78] capitalize"></span>
+            <div class="weather-icon text-3xl text-center">
+              <div class="placeholder w-14 h-14 rounded-[50%] bg-white/10 flex items-center justify-center animate-pulse ease-in-out">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.5)" stroke-width="2">
+                  <circle cx="12" cy="12" r="10"/>
+                  <path d="M12 6v6l4 2"/>
+                </svg>
               </div>
-              <div class="text-xs tracking-[2px] uppercase opacity-[0.6] mt-0.5">Detecting location</div>
+            </div>
+            <div class="weather-info">
+              <div class="weather-main flex items-center justify-center gap-2">
+                <span class="weather-temp font-['Cormorant_Garamond',serif] text-2xl font-light">--°C</span>
+                <span class="weather-desc text-sm opacity-[0.78] capitalize"></span>
+              </div>
+              <div class="current-location text-sm tracking-[2px] text-center uppercase opacity-[0.6] mt-0.5">Detecting location</div>
             </div>
           </div>
           <!-- search -->
@@ -125,7 +130,7 @@
        <section id="destinations" class="py-24">
         <div class="container">
           <div class="text-center mb-14">
-            <span class="block text-sm tracking-[4px] capitalize text-[#c4a882] mb-4"> curated collections</span>
+            <span class="block text-sm tracking-[4px] uppercase text-[#c4a882] mb-4"> curated collections</span>
             <h2 class="font-['Cormorant_Garamond',serif] font-normal text-[#3d2b1f] text-5xl/[1.2] capitalize ">popular <span class="italic text-[#c4a882]">destinations</span></h2>
             <p class="text-sm/relaxed mx-auto text-[#8b7355] mt-3">Handpicked places that capture the imagination and stir the soul</p>
           </div>
@@ -149,7 +154,7 @@
               </div>
               <!-- card body -->
               <div class="p-6">
-                <div class="text-sm tracking-[2px] capitalize mt-1.5 text-[#c4a882]">country</div>
+                <div class="text-sm tracking-[2px] uppercase mt-1.5 text-[#c4a882]">country</div>
                 <div class="font-['Cormorant_Garamond',serif] text-2xl text-[#3d2b1f] mb-3.5 capitalize">name</div>
                 <div class="tags flex flex-wrap gap-2">
                   <span class="textsm
@@ -230,8 +235,8 @@
         <div class="absolute -top-20 -bottom-20 left-0 right-0 bg-[url(https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=1920&q=85)] bg-cover bg-center bg-fixed will-change-transform"></div>
         <div class="absolute inset-0 flex items-center justify-center bg-linear-to-r from-[#2d3b2e]/80 to-[#3d2b1f]/50"></div>
           <div class="text-center text-white p-8 relative z-10">
-            <span class="text-[0.7rem] tracking-[5px] capitalize text-[#e8d5a3] block">every journey tells a story</span>
-            <h2 class="font-['Cormorant_Garamond',serif] font-light text-5xl/[1.2] mb-5 capitalize">the worlds await your <span class="text-[#e8d5a3]">curiosity</span></h2>
+            <span class="text-xs tracking-[5px] uppercase text-[#e8d5a3] mb-4 block">every journey tells a story</span>
+            <h2 class="font-['Cormorant_Garamond',serif] font-light text-5xl/[1.2] mb-5 capitalize">the world awaits your <span class="text-[#e8d5a3]">curiosity</span></h2>
             <p class="text-sm/[1.85] opacity-[.78] max-w-120 my-0 mx-auto">From sun-drenched coastlines to ancient mountain temples — every destination holds a universe of discovery.</p>
           </div>
         </div>
@@ -240,7 +245,7 @@
        <section id="experiences" class="py-24 px-4">
         <div class="container">
           <div class="text-center mb-14">
-            <span class="block text-[0.68rem] tracking-[4px] capitalize mb-3.5 text-[#c4a882]">Explore by Mood</span>
+            <span class="block text-[0.68rem] tracking-[4px] uppercase mb-3.5 text-[#c4a882]">Explore by Mood</span>
             <h2 class="font-['Cormorant_Garamond',serif] text-5xl/[1.2] font-medium text-[#3d2b1f] capitalize">define your <span class="italic text-[#c4a882]">experience</span></h2>
             <p class="text-sm/[1.85] max-w-120 mt-3 mx-auto text-[#8b7355]">Filter destinations by the kind of journey you crave</p>
           </div>
@@ -315,7 +320,7 @@
        <section id="inspiration" class="inspiration py-24 bg-[#f5f0e8]">
         <div class="container">
           <div class="text-center mb-14">
-            <span class="block text-[0.68rem] tracking-[4px] capitalize mb-4 text-[#c4a882]">travel stories</span>
+            <span class="block text-[0.68rem] tracking-[4px] uppercase mb-4 text-[#c4a882]">travel stories</span>
             <h2 class="font-['Cormorant_Garamond',serif] font-normal text-[#c4a882] text-5xl/[1.2] capitalize italic">inspirational <span class="text-[#3d2b1f] capitalize">journeys</span></h2>
             <p class="text-sm/relaxed mx-auto text-[#8b7355] mt-3">Stories that ignite the wanderer within</p>
           </div>
@@ -326,10 +331,10 @@
     </main>
     <footer class="bg-[#3d2b1f] pt-16 px-8">
       <div class="container">
-        <div class="grid md:grid-cols-3 gap-12 mb-12">
-          <div>
+        <div class="grid md:grid-cols-4 gap-12 mb-12">
+          <div class="col-span-2">
             <div class="foot-logo font-['Cormorant_Garamond',serif] font-light text-white text-3xl/[1.2] uppercase tracking-4px mb-2">horizons</div>
-            <div class="foot-tag text-[0.68rem] tracking-[2px] capitalize text-[#c4a882] mb-6">travel & study explorer</div>
+            <div class="foot-tag text-[0.68rem] tracking-[2px] uppercase text-[#c4a882] mb-6">travel & study explorer</div>
             <p class="foot-desc text-sm/[1.82] text-white/50 max-w-67.5">Bridging the world of travel and education, one destination at a time.</p>
           </div>
           <div>

@@ -47,3 +47,46 @@ mobileMenu.querySelectorAll('a , button').forEach(el => {
         mobileMenu.classList.replace('flex' , 'hidden')
     }
 })
+
+// current weather fetching
+const API_WKey = 'd691c8d14ff32a2c14d349ce22b22179'
+
+// weather icons mapping
+function setIcon(iconCode) {
+  const url = `https://openweathermap.org/img/wn/${iconCode}@2x.png`
+
+  const weatherIcon = document.querySelector('.weather-icon')
+  weatherIcon.innerHTML = `<img class="block drop-shadow-[0_2px_8px_rgba(0,0,0,0.4)] w-14 h-14" src="${url}" alt="weather icon">`
+}
+// current weather fetching
+function updateWeatherUI({iconCode , temp , desc , city}) {
+  if(iconCode) setIcon(iconCode)
+  if (temp !== undefined) document.querySelector('.weather-temp').textContent = temp
+  if (desc !== undefined) document.querySelector('.weather-desc').textContent = desc
+  if (city !== undefined) document.querySelector('.current-location').textContent = city.toUpperCase()
+}
+
+// الطقس الحالي حسب موقع المستخدم
+async function fetchWeather(lat, lon) {
+  updateWeatherUI({temp: '--°C', desc: '', city: 'Fetching weather ...', iconCode: null})
+  try {
+    const res = await fetch(`https://api.openweathermap.org/data/2.5/weather?lat=${lat}&lon=${lon}&appid=${API_WKey}&units=metric`)
+    
+    const data = await res.json()
+
+    updateWeatherUI({
+      iconCode: data.weather[0].icon,
+      temp: Math.round(data.main.temp) + "°C",
+      desc: data.weather[0].description,
+      city: data.name.toUpperCase()
+    })
+  } catch (err) {
+    updateWeatherUI({temp: '--°C', desc: 'Unable to fetch weather', city: '', iconCode: null})
+    console.error(err); 
+  }
+}
+// لو المستخدم لم يسمح بالوصول للموقع
+navigator.geolocation.getCurrentPosition((pos) => fetchWeather(pos.coords.latitude, pos.coords.longitude), (err) => {
+  updateWeatherUI({temp: '--°C', desc: 'Location access denied', city: '', iconCode: null})
+  console.error(err);
+})
