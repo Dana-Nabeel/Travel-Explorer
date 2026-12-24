@@ -49,7 +49,7 @@ export default function DestinationHero({ dest, place, facts, current }) {
         </div>
 
         <div className="h-fade flex flex-wrap items-center gap-4">
-          <a href="#overview" className="rounded-full bg-gold px-8 py-3 text-sm capitalize tracking-[2px] text-white transition-colors hover:bg-muted">Read about {dest.name}</a>
+          <a href="#overview" className="rounded-full bg-gold px-8 py-3 text-sm tracking-[1px] text-white transition-colors hover:bg-muted">Read about {dest.name}</a>
           {!dest.custom && (
             <div className="flex items-center gap-3 rounded-full border border-white/30 py-1 pl-1 pr-5 text-sm text-white">
               <HeartButton id={dest.id} name={dest.name} />

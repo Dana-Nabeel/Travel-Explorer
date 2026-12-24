@@ -43,7 +43,7 @@ export default function Hero({ introDelay = 0 }) {
         <div className="mx-auto max-w-3xl px-8 text-center">
           <h1 aria-label="Where dreams become journeys" className="mb-5 font-serif text-6xl/[1.04] font-light text-white md:text-8xl/[1.02]">
             {words.map(([w]) => (
-              <span key={w} aria-hidden className="inline-block overflow-hidden pb-2 align-bottom">
+              <span key={w} aria-hidden className="-mb-[0.18em] inline-block overflow-hidden pb-[0.18em] align-bottom">
                 <span className="hero-word inline-block px-2">{w}</span>
               </span>
             ))}

@@ -30,7 +30,7 @@ export default function Overview({ dest, intro, current, loading, currency }) {
           ].filter(Boolean).map(([k, v]) => (
             <div key={k} className="flex items-baseline justify-between gap-4 border-b border-line pb-4 last:border-0 last:pb-0">
               <dt className="text-muted">{k}</dt>
-              <dd className="text-right capitalize text-brown">{v}</dd>
+              <dd className="text-right text-brown first-letter:uppercase">{v}</dd>
             </div>
           ))}
         </dl>
