@@ -37,7 +37,7 @@ export default function Footer() {
         <hr className="mb-6 border-0 border-t border-white/5" />
         <div className="flex flex-col items-center justify-between gap-4 pb-6 md:flex-row">
           <div className="text-[0.72rem] text-white/35">
-            © {new Date().getFullYear()} Horizons · Designed &amp; built by {AUTHOR}
+            © {new Date().getFullYear()} Developer {AUTHOR}
           </div>
           {socials.length > 0 && (
             <div className="flex gap-6">

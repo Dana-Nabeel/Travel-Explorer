@@ -31,7 +31,7 @@ export default function StudyHere({ dest, facts }) {
           <div className="grid gap-3 md:grid-cols-3">
             {(data ?? Array.from({ length: 3 })).map((u, i) =>
               u ? (
-                <a key={u.name} href={u.url} target="_blank" rel="noreferrer" className="flex items-center gap-3 rounded-2xl bg-white p-4 transition-shadow hover:shadow-[0_6px_20px_rgba(61,43,31,.08)]">
+                <a key={u.name} href={u.url} target="_blank" rel="noreferrer" className="flex min-w-0 items-center gap-3 rounded-2xl bg-white p-4 transition-shadow hover:shadow-[0_6px_20px_rgba(61,43,31,.08)]">
                   <UniMonogram name={u.name} />
                   <span className="min-w-0 flex-1">
                     <span className="block truncate text-[0.95rem] text-brown">{u.name}</span>

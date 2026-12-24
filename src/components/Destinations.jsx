@@ -9,7 +9,7 @@ import CategoryTabs from "./CategoryTabs";
 import Pagination from "./Pagination";
 
 const PAGE_SIZE = 9;
-const DestinationsMap = lazy(() => import("./DestinationsMap")); // Leaflet only loads if the map is opened
+const DestinationsMap = lazy(() => import("./DestinationsMap")); // MapLibre only loads if the map is opened
 
 export default function Destinations() {
   // filter + page live in the URL (?cat=mountains&page=2): shareable, and Back undoes them

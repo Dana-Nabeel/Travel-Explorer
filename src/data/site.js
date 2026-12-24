@@ -1,8 +1,8 @@
 // Personal links shown in the footer. Leave a value empty ("") to hide it.
-export const AUTHOR = "Dana";
+export const AUTHOR = "Dana Nabeel Salem";
 export const SOCIAL = {
-  GitHub: "",
-  LinkedIn: "",
+  GitHub: "https://github.com/Dana-Nabeel",
+  LinkedIn: "https://www.linkedin.com/in/danasalem",
   Email: "", // e.g. "mailto:you@example.com"
 };
 

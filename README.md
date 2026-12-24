@@ -100,4 +100,4 @@ Build with `npm run build` and publish the `dist/` folder.
 
 ---
 
-Designed and built by Dana.
+© 2026 Developer Dana Nabeel Salem

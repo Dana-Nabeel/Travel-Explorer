@@ -7,7 +7,7 @@ import BackToTop from "./components/BackToTop";
 import { HERO_IMAGE } from "./components/Hero";
 import "./lib/gsap";
 import Home from "./pages/Home";
-// split heavier pages (Leaflet map etc.) out of the first download
+// split heavier pages (MapLibre map etc.) out of the first download
 const Favorites = lazy(() => import("./pages/Favorites"));
 const DestinationPage = lazy(() => import("./pages/DestinationPage"));
 const Universities = lazy(() => import("./pages/Universities"));
