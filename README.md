@@ -2,6 +2,8 @@
 
 A travel site for finding a place, checking the weather there today, reading the guide and seeing the best months to go. Built with React, running entirely on free, keyless APIs.
 
+**[Live demo](https://travel-explorer-amber.vercel.app)**
+
 ![Horizons home page](docs/screenshots/home.jpg)
 
 ## What you can do
